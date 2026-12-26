@@ -225,7 +225,7 @@
         "pycountry",
         "unittest"
       ],
-      "github": "https://github.com/Nikhil2005Rai/eightfold-candidate-transformer",
+      "github": "https://github.com/Nikhil2005Rai/Multi-Source-Candidate-Data-Transformer",
       "demo": "",
       "highlights": [
         "Designed a five-stage pipeline (Parse → Normalize → Identity Resolve → Merge → Project) with an internal CanonicalProfile as the single source of truth.",
